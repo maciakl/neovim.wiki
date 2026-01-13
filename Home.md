@@ -1,3 +1,3 @@
 Table of contents:
 
-* [Install Plug Manually]
+* [[Install Plug Manually]]
